@@ -1,0 +1,5 @@
+{
+  "name": "MovieAdmin Pro",
+  "description": "A professional admin panel for movie download websites with TMDB and Blogger integration.",
+  "requestFramePermissions": []
+}
